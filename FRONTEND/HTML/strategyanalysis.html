@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Strategy Analysis</title>
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;500;600;700&family=Roboto+Mono:wght@400;500&display=swap"
+        rel="stylesheet">
+
+    <!-- Strategy Analysis CSS -->
+    <link rel="stylesheet" href="../CSS/strategyanalysis.css">
+
+    <!-- Chart.js -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+</head>
+
+
+<body>
+
+    <div class="app">
+
+        <!-- =====================================================
+             SIDEBAR
+        ====================================================== -->
+
+        <aside class="sidebar">
+
+            <!-- BRAND -->
+
+            <div class="brand">
+
+                <div class="logo-box">
+                    F1
+                </div>
+
+                <div class="brand-text">
+                    <h2>APEX DATA</h2>
+                    <p>Telemetry Lab</p>
+                </div>
+
+            </div>
+
+
+            <!-- WORKSPACE -->
+
+            <div class="workspace">
+
+                <div class="workspace-title">
+                    WORKSPACE
+                </div>
+
+
+                <!-- NAVIGATION -->
+
+                <nav class="side-nav">
+
+                    <!-- HOME -->
+
+                    <a href="../HTML/FRONTEND.HTML">
+                        <i class="fa-solid fa-house"></i>
+                        <span class="nav-number">00</span>
+                        <span>Home</span>
+                    </a>
+
+
+                    <!-- OVERVIEW -->
+
+                    <a href="../HTML/overview.html">
+                        <i class="fa-solid fa-chart-column"></i>
+                        <span class="nav-number">01</span>
+                        <span>Overview</span>
+                    </a>
+
+
+                    <!-- RACE ANALYSIS -->
+
+                    <a href="../HTML/raceanalysis.html">
+                        <i class="fa-regular fa-flag"></i>
+                        <span class="nav-number">02</span>
+                        <span>Race Analysis</span>
+                    </a>
+
+
+                    <!-- DRIVER ANALYSIS -->
+
+                    <a href="../HTML/driveranalysis.html">
+                        <i class="fa-solid fa-car-side"></i>
+                        <span class="nav-number">03</span>
+                        <span>Driver Analysis</span>
+                    </a>
+
+
+                    <!-- STRATEGY ANALYSIS - ACTIVE -->
+
+                    <a href="../HTML/strategyanalysis.html" class="active">
+                        <i class="fa-solid fa-layer-group"></i>
+                        <span class="nav-number">04</span>
+                        <span>Strategy Analysis</span>
+                    </a>
+
+
+                    <!-- TELEMETRY -->
+
+                    <a href="../HTML/telemetry.html">
+                        <i class="fa-solid fa-wave-square"></i>
+                        <span class="nav-number">05</span>
+                        <span>Telemetry</span>
+                    </a>
+
+
+                    <!-- STATISTICS -->
+
+                    <a href="../HTML/statistics.html">
+                        <i class="fa-solid fa-gauge-high"></i>
+                        <span class="nav-number">06</span>
+                        <span>Statistics</span>
+                    </a>
+
+
+                </nav>
+
+            </div>
+
+        </aside>
+
+
+        <!-- =====================================================
+             MAIN CONTENT
+        ====================================================== -->
+
+        <main class="main-content">
+
+
+            <!-- ================= TOP BAR ================= -->
+
+            <header class="topbar">
+
+                <div class="breadcrumb">
+
+                    <span>RESEARCH PROJECT</span>
+
+                    <b>/</b>
+
+                    <strong>Strategy Analysis</strong>
+
+                </div>
+
+
+                <div class="top-actions">
+
+                    
+
+                </div>
+
+            </header>
+
+
+            <!-- ================= PAGE HEADING ================= -->
+
+            <section class="page-heading">
+
+                <div>
+
+                    <div class="eyebrow">
+                        FORMULA 1 PERFORMANCE PRO
+                    </div>
+
+                    <h1>
+                        Strategy Analysis
+                    </h1>
+
+                    <p>
+                        How do race strategies influence performance?
+                        Explore the answer through clearly marked sample data.
+                    </p>
+
+                </div>
+
+
+                <div class="updated">
+
+                    <span>
+                        LAST UPDATED
+                    </span>
+
+                    <strong>
+                        JUST NOW
+                    </strong>
+
+                </div>
+
+            </section>
+
+
+            <!-- ================= RESEARCH SIGNAL ================= -->
+
+            <section class="research-signal">
+
+                <div class="signal-icon">
+                    〽
+                </div>
+
+                <div>
+
+                    <div class="signal-title">
+                        RESEARCH SIGNAL
+                    </div>
+
+                    <p>
+                        Strategy outcomes are calculated from each driver's
+                        raw pit-stop and result records.
+                    </p>
+
+                </div>
+
+            </section>
+
+
+            <!-- ================= CHARTS ================= -->
+
+            <section class="chart-grid">
+
+
+                <!-- STRATEGY DISTRIBUTION -->
+
+                <div class="chart-card">
+
+                    <div class="card-header">
+
+                        <div>
+
+                            <div class="card-label">
+                                STOPS / COUNT
+                            </div>
+
+                            <h2>
+                                Strategy distribution
+                            </h2>
+
+                        </div>
+
+                        <div class="settings-icon">
+                            <i class="fa-solid fa-sliders"></i>
+                        </div>
+
+                    </div>
+
+
+                    <div class="chart-container">
+
+                        <canvas id="strategyChart"></canvas>
+
+                    </div>
+
+                </div>
+
+
+                <!-- STOPS VS FINISH -->
+
+                <div class="chart-card">
+
+                    <div class="card-header">
+
+                        <div>
+
+                            <div class="card-label">
+                                STRATEGY / OUTCOME
+                            </div>
+
+                            <h2>
+                                Stops vs finish
+                            </h2>
+
+                        </div>
+
+                        <div class="settings-icon">
+                            <i class="fa-solid fa-sliders"></i>
+                        </div>
+
+                    </div>
+
+
+                    <div class="chart-container">
+
+                        <canvas id="finishChart"></canvas>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- ================= PIT STOP ANALYSIS ================= -->
+
+            <section class="pit-card">
+
+                <div class="card-header">
+
+                    <div>
+
+                        <div class="card-label">
+                            PIT LANE / RAW RECORDS
+                        </div>
+
+                        <h2>
+                            Pit stop analysis
+                        </h2>
+
+                    </div>
+
+                    <div class="settings-icon">
+                        <i class="fa-solid fa-sliders"></i>
+                    </div>
+
+                </div>
+
+
+                <div class="stats-grid">
+
+
+                    <div class="stat">
+
+                        <span>
+                            Average duration
+                        </span>
+
+                        <strong>
+                            2.46s
+                        </strong>
+
+                    </div>
+
+
+                    <div class="stat">
+
+                        <span>
+                            Fastest stop
+                        </span>
+
+                        <strong>
+                            2.10s
+                        </strong>
+
+                    </div>
+
+
+                    <div class="stat">
+
+                        <span>
+                            Slowest stop
+                        </span>
+
+                        <strong>
+                            2.82s
+                        </strong>
+
+                    </div>
+
+
+                    <div class="stat">
+
+                        <span>
+                            Total stops
+                        </span>
+
+                        <strong>
+                            183
+                        </strong>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+        </main>
+
+    </div>
+
+
+    <!-- Strategy Analysis JavaScript -->
+
+    <script src="../../BACKEND/JAVASCRIPT/strategyanalysis.js"></script>
+
+</body>
+
+</html>

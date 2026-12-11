@@ -1,0 +1,702 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Statistics | Apex Data</title>
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;500;600;700&family=Roboto+Mono:wght@400;500&display=swap"
+        rel="stylesheet">
+
+    <!-- Chart.js -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+    <!-- Statistics CSS -->
+    <link rel="stylesheet" href="../CSS/statistics.css">
+</head>
+
+<body>
+
+<div class="app">
+
+    <!-- =====================================================
+         SIDEBAR
+    ====================================================== -->
+
+    <aside class="sidebar">
+
+        <!-- BRAND -->
+
+        <div class="brand">
+
+            <div class="logo-box">
+                F1
+            </div>
+
+            <div class="brand-text">
+                <h2>APEX DATA</h2>
+                <p>Telemetry Lab</p>
+            </div>
+
+        </div>
+
+
+        <!-- WORKSPACE -->
+
+        <div class="workspace">
+
+            <div class="workspace-header">
+                <div class="workspace-title">
+                    WORKSPACE
+                </div>
+
+            </div>
+
+
+            <!-- NAVIGATION -->
+
+            <nav class="side-nav">
+
+                <a href="../HTML/FRONTEND.HTML">
+                    <i class="fa-solid fa-house"></i>
+                    <span class="nav-number">00</span>
+                    <span>Home</span>
+                </a>
+
+
+                <a href="../HTML/overview.html">
+                    <i class="fa-solid fa-chart-column"></i>
+                    <span class="nav-number">01</span>
+                    <span>Overview</span>
+                </a>
+
+
+                <a href="../HTML/raceanalysis.html">
+                    <i class="fa-regular fa-flag"></i>
+                    <span class="nav-number">02</span>
+                    <span>Race Analysis</span>
+                </a>
+
+
+                <a href="../HTML/driveranalysis.html">
+                    <i class="fa-solid fa-car-side"></i>
+                    <span class="nav-number">03</span>
+                    <span>Driver Analysis</span>
+                </a>
+
+
+                <a href="../HTML/strategyanalysis.html">
+                    <i class="fa-solid fa-layer-group"></i>
+                    <span class="nav-number">04</span>
+                    <span>Strategy Analysis</span>
+                </a>
+
+
+                <a href="../HTML/telemetry.html">
+                    <i class="fa-solid fa-wave-square"></i>
+                    <span class="nav-number">05</span>
+                    <span>Telemetry</span>
+                </a>
+
+
+                <!-- ACTIVE -->
+
+                <a href="../HTML/statistics.html" class="active">
+                    <i class="fa-solid fa-gauge-high"></i>
+                    <span class="nav-number">06</span>
+                    <span>Statistics</span>
+                </a>
+
+
+                
+
+            </nav>
+
+        </div>
+
+    </aside>
+
+
+
+    <!-- =====================================================
+         MAIN CONTENT
+    ====================================================== -->
+
+    <main class="main-content">
+
+
+        <!-- TOP BAR -->
+
+        <header class="topbar">
+
+            <div class="breadcrumb">
+
+                <span>RESEARCH PROJECT</span>
+
+                <b>/</b>
+
+                <strong>Statistics</strong>
+
+            </div>
+
+
+            <div class="top-actions">
+
+                
+
+            </div>
+
+        </header>
+
+
+
+        <!-- =================================================
+             PAGE HEADER
+        ================================================== -->
+
+        <section class="page-heading">
+
+            <div>
+
+                <div class="eyebrow">
+                    FORMULA 1 PERFORMANCE PRO
+                </div>
+
+                <h1>
+                    Statistics
+                </h1>
+
+                <p>
+                    How do race strategies influence performance?
+                    Explore the answer through clearly marked sample data.
+                </p>
+
+            </div>
+
+
+            <div class="updated">
+
+                <span>
+                    LAST UPDATED
+                </span>
+
+                <strong>
+                    JUST NOW
+                </strong>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =================================================
+             STATISTICAL NOTE
+        ================================================== -->
+
+        <section class="statistical-note">
+
+            <div class="note-icon">
+                <i class="fa-solid fa-bullseye"></i>
+            </div>
+
+            <div>
+
+                <div class="note-title">
+                    STATISTICAL NOTE
+                </div>
+
+                <p>
+                    <strong>DEMO DATA</strong> is synthetic presentation data.
+                    Continuous measures use raw lap records; race-level measures
+                    use one result row per driver.
+                </p>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =================================================
+             DESCRIPTIVE STATISTICS
+        ================================================== -->
+
+        <section class="statistics-card">
+
+            <div class="card-header">
+
+                <div>
+
+                    <div class="card-label">
+                        CENTRAL TENDENCY / DISPERSION
+                    </div>
+
+                    <h2>
+                        Descriptive statistics
+                    </h2>
+
+                </div>
+
+                <div class="settings-icon">
+                    <i class="fa-solid fa-sliders"></i>
+                </div>
+
+            </div>
+
+
+            <div class="statistics-table-wrapper">
+
+                <table class="statistics-table">
+
+                    <thead>
+
+                        <tr>
+                            <th>METRIC</th>
+                            <th>MEAN</th>
+                            <th>MEDIAN</th>
+                            <th>MODE</th>
+                            <th>MIN</th>
+                            <th>MAX</th>
+                            <th>STD DEV</th>
+                            <th>VARIANCE</th>
+                            <th>IQR</th>
+                        </tr>
+
+                    </thead>
+
+
+                    <tbody>
+
+                        <tr>
+                            <td class="metric-name">Lap Time</td>
+                            <td>82.76</td>
+                            <td>82.80</td>
+                            <td>No unique mode</td>
+                            <td>74.40</td>
+                            <td>89.11</td>
+                            <td>2.50</td>
+                            <td>6.26</td>
+                            <td>3.53</td>
+                        </tr>
+
+
+                        <tr>
+                            <td class="metric-name">Speed</td>
+                            <td>261.30</td>
+                            <td>261.30</td>
+                            <td>No unique mode</td>
+                            <td>252.60</td>
+                            <td>270.00</td>
+                            <td>4.02</td>
+                            <td>16.15</td>
+                            <td>5.70</td>
+                        </tr>
+
+
+                        <tr>
+                            <td class="metric-name">Finishing Position</td>
+                            <td>11.48</td>
+                            <td>11.00</td>
+                            <td>No unique mode</td>
+                            <td>1.00</td>
+                            <td>22.00</td>
+                            <td>6.48</td>
+                            <td>41.98</td>
+                            <td>10.00</td>
+                        </tr>
+
+
+                        <tr>
+                            <td class="metric-name">Points</td>
+                            <td>5.11</td>
+                            <td>0.00</td>
+                            <td>No unique mode</td>
+                            <td>0.00</td>
+                            <td>25.00</td>
+                            <td>7.76</td>
+                            <td>60.19</td>
+                            <td>8.00</td>
+                        </tr>
+
+
+                        <tr>
+                            <td class="metric-name">Position Change</td>
+                            <td>0.02</td>
+                            <td>0.00</td>
+                            <td>No unique mode</td>
+                            <td>-2.00</td>
+                            <td>2.00</td>
+                            <td>1.29</td>
+                            <td>1.65</td>
+                            <td>2.00</td>
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =================================================
+             CHART GRID 1
+        ================================================== -->
+
+        <section class="chart-grid">
+
+
+            <!-- HISTOGRAM -->
+
+            <div class="chart-card">
+
+                <div class="card-header">
+
+                    <div>
+
+                        <div class="card-label">
+                            HISTOGRAM / RAW LAPS
+                        </div>
+
+                        <h2>
+                            Lap-time distribution
+                        </h2>
+
+                    </div>
+
+                    <div class="settings-icon">
+                        <i class="fa-solid fa-sliders"></i>
+                    </div>
+
+                </div>
+
+
+                <div class="chart-container">
+                    <canvas id="histogramChart"></canvas>
+                </div>
+
+            </div>
+
+
+
+            <!-- SCATTER -->
+
+            <div class="chart-card">
+
+                <div class="card-header">
+
+                    <div>
+
+                        <div class="card-label">
+                            SCATTER / DRIVER
+                        </div>
+
+                        <h2>
+                            Average lap vs finish
+                        </h2>
+
+                    </div>
+
+                    <div class="settings-icon">
+                        <i class="fa-solid fa-sliders"></i>
+                    </div>
+
+                </div>
+
+
+                <div class="chart-container">
+                    <canvas id="scatterChart"></canvas>
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =================================================
+             CHART GRID 2
+        ================================================== -->
+
+        <section class="chart-grid">
+
+
+            <!-- BOX PLOT -->
+
+            <div class="chart-card">
+
+                <div class="card-header">
+
+                    <div>
+
+                        <div class="card-label">
+                            DISTRIBUTION / QUARTILES
+                        </div>
+
+                        <h2>
+                            Lap-time box plot
+                        </h2>
+
+                    </div>
+
+                    <div class="settings-icon">
+                        <i class="fa-solid fa-sliders"></i>
+                    </div>
+
+                </div>
+
+
+                <div class="boxplot-container">
+
+                    <div class="box-row">
+
+                        <span class="tyre-name">
+                            Soft
+                        </span>
+
+                        <div class="box-line">
+                            <span class="whisker left"></span>
+                            <span class="box">
+                                <span class="median"></span>
+                            </span>
+                            <span class="whisker right"></span>
+                        </div>
+
+                        <span class="median-label">
+                            80.45s median
+                        </span>
+
+                    </div>
+
+
+                    <div class="box-row">
+
+                        <span class="tyre-name">
+                            Medium
+                        </span>
+
+                        <div class="box-line">
+                            <span class="whisker left"></span>
+                            <span class="box medium">
+                                <span class="median"></span>
+                            </span>
+                            <span class="whisker right"></span>
+                        </div>
+
+                        <span class="median-label">
+                            82.32s median
+                        </span>
+
+                    </div>
+
+
+                    <div class="box-row">
+
+                        <span class="tyre-name">
+                            Hard
+                        </span>
+
+                        <div class="box-line">
+                            <span class="whisker left"></span>
+                            <span class="box hard">
+                                <span class="median"></span>
+                            </span>
+                            <span class="whisker right"></span>
+                        </div>
+
+                        <span class="median-label">
+                            83.34s median
+                        </span>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- HEATMAP -->
+
+            <div class="chart-card">
+
+                <div class="card-header">
+
+                    <div>
+
+                        <div class="card-label">
+                            NUMERIC / PEARSON
+                        </div>
+
+                        <h2>
+                            Correlation heatmap
+                        </h2>
+
+                    </div>
+
+                    <div class="settings-icon">
+                        <i class="fa-solid fa-sliders"></i>
+                    </div>
+
+                </div>
+
+
+                <div class="heatmap">
+
+                    <div class="heatmap-corner"></div>
+
+                    <div class="heat-label">Lap</div>
+                    <div class="heat-label">Speed</div>
+                    <div class="heat-label">Finish</div>
+                    <div class="heat-label">Points</div>
+
+
+                    <div class="row-label">Lap time</div>
+
+                    <div class="heat positive">1.00</div>
+                    <div class="heat negative">-0.34</div>
+                    <div class="heat weak">0.01</div>
+                    <div class="heat negative">-0.02</div>
+
+
+                    <div class="row-label">Speed</div>
+
+                    <div class="heat negative">-0.34</div>
+                    <div class="heat positive">1.00</div>
+                    <div class="heat negative">-0.02</div>
+                    <div class="heat negative">-0.04</div>
+
+
+                    <div class="row-label">Pit duration</div>
+
+                    <div class="heat weak">0.01</div>
+                    <div class="heat negative">-0.02</div>
+                    <div class="heat positive">1.00</div>
+                    <div class="heat negative">-0.01</div>
+
+
+                    <div class="row-label">Finish</div>
+
+                    <div class="heat negative">-0.02</div>
+                    <div class="heat negative">-0.04</div>
+                    <div class="heat negative">-0.01</div>
+                    <div class="heat positive">1.00</div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =================================================
+             CATEGORICAL MODES
+        ================================================== -->
+
+        <section class="modes-card">
+
+            <div class="card-header">
+
+                <div>
+
+                    <div class="card-label">
+                        MODE / DISCRETE VARIABLES
+                    </div>
+
+                    <h2>
+                        Categorical modes
+                    </h2>
+
+                </div>
+
+                <div class="settings-icon">
+                    <i class="fa-solid fa-sliders"></i>
+                </div>
+
+            </div>
+
+
+            <div class="modes-grid">
+
+
+                <div class="mode-item">
+
+                    <span>
+                        Tyre compound
+                    </span>
+
+                    <strong>
+                        Hard
+                    </strong>
+
+                </div>
+
+
+                <div class="mode-item">
+
+                    <span>
+                        Starting position
+                    </span>
+
+                    <strong>
+                        No unique mode
+                    </strong>
+
+                </div>
+
+
+                <div class="mode-item">
+
+                    <span>
+                        Finishing position
+                    </span>
+
+                    <strong>
+                        22
+                    </strong>
+
+                </div>
+
+
+                <div class="mode-item">
+
+                    <span>
+                        Pit-stop count
+                    </span>
+
+                    <strong>
+                        3
+                    </strong>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+    </main>
+
+</div>
+
+
+<!-- Statistics JavaScript -->
+<script src="../../BACKEND/JAVASCRIPT/statistics.js"></script>
+
+</body>
+</html>

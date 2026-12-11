@@ -1,0 +1,418 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #080808;
+    font-family: Arial, sans-serif;
+}
+
+.navigation {
+    height: 74px;
+    width: 100%;
+
+    display: flex;
+    align-items: center;
+
+    padding: 0 5.5%;
+
+    background-color: rgba(8, 8, 8, 0.95);
+
+    border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+
+    color: white;
+}
+
+
+/* ---------------- LOGO ---------------- */
+
+.logo {
+    width: 42px;
+    height: 42px;
+
+    margin-right: 12px;
+
+    background-color: #ff1e14;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+
+/* ---------------- BRAND NAME ---------------- */
+
+.brand-name {
+    font-size: 14px;
+    font-weight: bold;
+
+    letter-spacing: 0.5px;
+
+    white-space: nowrap;
+}
+
+
+/* ---------------- NAVIGATION LINKS ---------------- */
+
+.nav-links {
+    display: flex;
+    align-items: center;
+
+    gap: 30px;
+
+    margin-left: auto;
+    margin-right: 50px;
+
+    height: 100%;
+}
+
+.nav-links a {
+    position: relative;
+
+    color: #9b9b9b;
+
+    text-decoration: none;
+
+    font-size: 12px;
+
+    white-space: nowrap;
+
+    height: 100%;
+
+    display: flex;
+    align-items: center;
+
+    transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+    color: white;
+}
+
+
+/* Active Home link */
+
+.nav-links a.active {
+    color: white;
+}
+
+.nav-links a.active::after {
+    content: "";
+
+    position: absolute;
+
+    bottom: 0;
+    left: 0;
+
+    width: 30px;
+    height: 2px;
+
+    background-color: #ff2115;
+
+    border-radius: 5px;
+}
+
+
+/* ---------------- DASHBOARD BUTTON ---------------- */
+
+.dashboard-btn {
+    height: 46px;
+    width: 148px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    gap: 14px;
+
+    background-color: #ff2115;
+
+    color: white;
+
+    text-decoration: none;
+
+    font-size: 11px;
+    font-weight: bold;
+
+    transition: background-color 0.3s ease;
+}
+
+.dashboard-btn:hover {
+    background-color: #d91810;
+}
+
+.dashboard-btn span {
+    font-size: 18px;
+}
+/* =========================
+   HERO SECTION
+========================= */
+
+.hero {
+    height: calc(100vh - 74px);
+    width: 100%;
+
+    position: relative;
+
+    overflow: hidden;
+
+    background-color: black;
+}
+
+
+/* =========================
+   SLIDESHOW
+========================= */
+
+.slideshow {
+    position: absolute;
+
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    height: 100%;
+}
+
+.slide {
+    position: absolute;
+
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+
+    opacity: 0;
+
+    transition: opacity 1.2s ease-in-out;
+}
+
+.slide.active {
+    opacity: 1;
+}
+
+
+/* =========================
+   DARK OVERLAY
+========================= */
+
+.hero-overlay {
+    position: absolute;
+
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    height: 100%;
+
+    background: rgba(0, 0, 0, 0.65);
+}
+
+
+/* =========================
+   HERO CONTENT
+========================= */
+
+.hero-content {
+    position: absolute;
+
+    top: 50%;
+    left: 10%;
+
+    transform: translateY(-50%);
+
+    width: 650px;
+
+    color: white;
+
+    z-index: 2;
+}
+
+
+/* SMALL TITLE */
+
+.small-title {
+    color: #8c8c8c;
+
+    font-size: 12px;
+
+    letter-spacing: 2px;
+
+    margin-bottom: 25px;
+}
+
+
+/* =========================
+   MAIN HEADING
+========================= */
+
+.hero-content h1 {
+    font-family: Impact, "Arial Narrow", sans-serif;
+
+    font-size: 85px;
+
+    line-height: 0.95;
+
+    letter-spacing: 2px;
+
+    margin: 0;
+
+    font-weight:normal;
+}
+
+.hero-content h1 span {
+    display: block;
+
+    color: #ff2115;
+}
+
+
+/* =========================
+   RED LINE
+========================= */
+
+.red-line {
+    width: 55px;
+    height: 3px;
+
+    background-color: #ff2115;
+
+    margin-top: 25px;
+    margin-bottom: 25px;
+}
+
+
+/* =========================
+   SUBTITLE
+========================= */
+
+.hero-content h2 {
+    font-size: 24px;
+
+    margin-bottom: 12px;
+
+    font-weight: bold;
+}
+
+
+/* =========================
+   DESCRIPTION
+========================= */
+
+.description {
+    width: 520px;
+
+    color: #c5c5c5;
+
+    font-size: 15px;
+
+    line-height: 1.8;
+
+    margin-bottom: 28px;
+}
+
+
+/* =========================
+   BUTTONS
+========================= */
+
+.hero-buttons {
+    display: flex;
+
+    gap: 12px;
+}
+
+
+.explore-btn,
+.analysis-btn {
+    height: 48px;
+
+    padding: 0 18px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    gap: 18px;
+
+    text-decoration: none;
+
+    font-size: 12px;
+
+    font-weight: bold;
+}
+.slide-controls {
+    position: absolute;
+
+    bottom: 35px;
+    left: 50%;
+
+    transform: translateX(-50%);
+
+    display: flex;
+
+    gap: 8px;
+
+    z-index: 5;
+}
+
+.slide-line {
+    width: 35px;
+    height: 3px;
+
+    background-color: rgba(255, 255, 255, 0.35);
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+.slide-line:hover {
+    background-color: rgba(255, 255, 255, 0.7);
+}
+
+.slide-line.active {
+    width: 55px;
+
+    background-color: #ff2115;
+}
+
+/* RED BUTTON */
+
+.explore-btn {
+    background-color: #ff2115;
+
+    color: white;
+}
+
+
+/* OUTLINE BUTTON */
+
+.analysis-btn {
+    border: 1px solid #666;
+
+    color: white;
+
+    background-color: rgba(0, 0, 0, 0.3);
+}
+
+
+.explore-btn span,
+.analysis-btn span {
+    font-size: 18px;
+}
+
+
+/* HOVER EFFECT */
+
+.explore-btn:hover {
+    background-color: #d91910;
+}
+
+.analysis-btn:hover {
+    border-color: white;
+}

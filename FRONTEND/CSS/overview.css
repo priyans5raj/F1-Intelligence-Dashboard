@@ -1,0 +1,857 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #08090b;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+
+/* =================================
+   MAIN PAGE
+================================= */
+
+.overview-page {
+    min-height: 100vh;
+    display: flex;
+}
+
+
+/* =================================
+   SIDEBAR
+================================= */
+
+.sidebar {
+    width: 240px;
+    min-height: 100vh;
+
+    background-color: #090a0c;
+
+    border-right: 1px solid #292a2e;
+
+    position: fixed;
+    left: 0;
+    top: 0;
+
+    padding: 28px 16px;
+}
+
+
+/* =================================
+   BRAND
+================================= */
+
+.brand {
+    display: flex;
+    align-items: center;
+
+    padding: 0 10px;
+}
+
+
+.logo-box {
+    width: 36px;
+    height: 36px;
+
+    background-color: #ff2115;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-weight: bold;
+    font-size: 18px;
+
+    margin-right: 10px;
+}
+
+
+.brand-text h2 {
+    font-size: 14px;
+    letter-spacing: 0.5px;
+}
+
+
+.brand-text p {
+    color: #777982;
+
+    font-size: 11px;
+
+    margin-top: 4px;
+}
+
+
+/* =================================
+   WORKSPACE
+================================= */
+
+.workspace {
+    margin-top: 40px;
+}
+
+
+.workspace-title {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 0 10px;
+
+    margin-bottom: 20px;
+}
+
+
+.workspace-title span {
+    color: #737781;
+
+    font-size: 10px;
+
+    letter-spacing: 1.5px;
+}
+
+
+.workspace-title strong {
+    color: #ff2115;
+
+    font-size: 10px;
+
+    letter-spacing: 1px;
+}
+
+
+/* =================================
+   SIDEBAR NAVIGATION
+================================= */
+
+.side-nav {
+    display: flex;
+    flex-direction: column;
+
+    gap: 5px;
+}
+
+
+.side-nav a {
+    height: 49px;
+
+    display: flex;
+    align-items: center;
+
+    text-decoration: none;
+
+    color: #8d9099;
+
+    border-radius: 5px;
+
+    padding: 0 10px;
+
+    font-size: 16px;
+
+    transition: 0.2s;
+}
+
+
+.side-nav a i {
+    width: 25px;
+
+    font-size: 15px;
+
+    color: #72757e;
+}
+
+
+.nav-number {
+    width: 28px;
+
+    color: #666a73;
+
+    font-size: 10px;
+
+    margin-left: 3px;
+}
+
+
+.side-nav a:hover {
+    background-color: #17181c;
+    color: white;
+}
+
+
+/* ACTIVE OVERVIEW */
+
+.side-nav a.active {
+    background-color: #202125;
+
+    color: white;
+
+    border-left: 2px solid #ff2115;
+}
+
+
+.side-nav a.active i,
+.side-nav a.active .nav-number {
+    color: #ff2115;
+}
+
+
+/* =================================
+   MAIN CONTENT
+================================= */
+
+.main-content {
+    margin-left: 240px;
+
+    width: calc(100% - 240px);
+
+    min-height: 100vh;
+}
+
+
+/* =================================
+   TOP BAR
+================================= */
+
+.top-bar {
+    height: 70px;
+
+    border-bottom: 1px solid #292a2e;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    padding: 0 42px;
+}
+
+
+.breadcrumb {
+    display: flex;
+    align-items: center;
+
+    gap: 13px;
+}
+
+
+.breadcrumb span {
+    color: #666a73;
+
+    font-size: 11px;
+}
+
+
+.breadcrumb b {
+    color: #555860;
+
+    font-size: 12px;
+}
+
+
+.breadcrumb strong {
+    color: white;
+
+    font-size: 13px;
+}
+
+
+.top-actions {
+    display: flex;
+
+    align-items: center;
+
+    gap: 16px;
+}
+
+
+.demo-button {
+    background: transparent;
+
+    border: 1px solid #55421d;
+
+    color: #ffb800;
+
+    padding: 7px 13px;
+
+    font-size: 11px;
+
+    cursor: pointer;
+}
+
+
+.demo-button span {
+    display: inline-block;
+
+    width: 6px;
+    height: 6px;
+
+    background-color: #ffb800;
+
+    border-radius: 50%;
+
+    margin-right: 7px;
+}
+
+
+.refresh-icon {
+    color: #73767e;
+
+    font-size: 14px;
+
+    cursor: pointer;
+}
+
+
+/* =================================
+   OVERVIEW HEADER
+================================= */
+
+.overview-header {
+    min-height: 190px;
+
+    padding: 50px 42px 30px;
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: flex-end;
+
+    border-bottom: 1px solid #16171a;
+}
+
+
+.header-left {
+    max-width: 900px;
+}
+
+
+.section-label {
+    color: #777d89;
+
+    font-size: 11px;
+
+    letter-spacing: 2px;
+
+    margin-bottom: 18px;
+}
+
+
+.header-left h1 {
+    font-size: 40px;
+
+    line-height: 1.1;
+
+    margin-bottom: 12px;
+
+    font-weight: 700;
+}
+
+
+.description {
+    color: #7d8089;
+
+    font-size: 14px;
+
+    line-height: 1.5;
+}
+
+
+.updated {
+    text-align: right;
+
+    margin-bottom: 4px;
+}
+
+
+.updated p {
+    color: #666a73;
+
+    font-size: 9px;
+
+    letter-spacing: 1px;
+
+    margin-bottom: 8px;
+}
+
+
+.updated strong {
+    color: #00d9c7;
+
+    font-size: 11px;
+}
+/* =================================
+   FILTERS
+================================= */
+
+.filters {
+    margin: 0 42px;
+
+    min-height: 74px;
+
+    border: 1px solid #292a2e;
+
+    display: flex;
+    align-items: center;
+
+    padding: 15px;
+
+    gap: 12px;
+}
+
+
+/* FILTER TITLE */
+
+.filter-title {
+    width: 75px;
+
+    display: flex;
+    align-items: center;
+
+    gap: 10px;
+}
+
+.filter-title i {
+    color: #8a8d96;
+
+    font-size: 14px;
+}
+
+.filter-title span {
+    color: #9a9da5;
+
+    font-size: 10px;
+
+    font-weight: bold;
+}
+
+
+/* INDIVIDUAL FILTER */
+
+.filter-box {
+    width: 145px;
+
+    display: flex;
+    flex-direction: column;
+
+    gap: 5px;
+}
+
+
+.filter-box label {
+    color: #6f737c;
+
+    font-size: 9px;
+
+    letter-spacing: 0.5px;
+}
+
+
+/* SELECT */
+
+.filter-box select {
+    width: 100%;
+
+    height: 35px;
+
+    background-color: #1a1b20;
+
+    border: 1px solid #303137;
+
+    color: #e4e5e8;
+
+    padding: 0 10px;
+
+    font-size: 12px;
+
+    outline: none;
+
+    cursor: pointer;
+}
+
+
+.filter-box select:hover {
+    border-color: #4a4c52;
+}
+
+
+.filter-box select:focus {
+    border-color: #ff2115;
+}
+/* =========================================
+   STATISTICS CARDS
+========================================= */
+
+.stats-cards {
+    margin: 20px 42px 0 42px;
+
+    width: calc(100% - 84px);
+
+    display: grid;
+
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+
+    gap: 10px;
+}
+
+
+/* =========================================
+   INDIVIDUAL CARD
+========================================= */
+
+.stat-card {
+    height: 136px;
+
+    background-color: #111216;
+
+    border: 1px solid #292a2e;
+
+    padding: 16px;
+
+    display: flex;
+
+    flex-direction: column;
+
+    justify-content: space-between;
+
+    min-width: 0;
+}
+
+
+/* =========================================
+   ICON
+========================================= */
+
+.stat-icon {
+    height: 20px;
+
+    color: #ff2115;
+
+    font-size: 16px;
+
+    display: flex;
+
+    align-items: center;
+}
+
+
+/* =========================================
+   LABEL
+========================================= */
+
+.stat-label {
+    color: #777b85;
+
+    font-size: 10px;
+
+    font-weight: normal;
+
+    letter-spacing: 0;
+}
+
+
+/* =========================================
+   VALUE
+========================================= */
+
+.stat-value {
+    color: #f2f2f3;
+
+    font-size: 28px;
+
+    font-weight: 700;
+
+    line-height: 1;
+
+    letter-spacing: -0.5px;
+}
+
+
+/* =========================================
+   DESCRIPTION
+========================================= */
+
+.stat-description {
+    color: #555963;
+
+    font-size: 9px;
+
+    letter-spacing: 1px;
+}
+/* =========================================
+   CHARTS GRID
+========================================= */
+
+.charts-grid {
+    margin: 20px 42px 40px 42px;
+
+    display: grid;
+
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+
+    gap: 12px;
+}
+
+
+/* =========================================
+   CHART CARD
+========================================= */
+
+.chart-card {
+    height: 375px;
+
+    background-color: #111216;
+
+    border: 1px solid #292a2e;
+
+    padding: 22px;
+}
+
+
+/* =========================================
+   CHART HEADING
+========================================= */
+
+.chart-heading {
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: flex-start;
+
+    margin-bottom: 12px;
+}
+
+
+.chart-label {
+    color: #737887;
+
+    font-size: 10px;
+
+    letter-spacing: 2px;
+
+    margin-bottom: 9px;
+}
+
+
+.chart-heading h2 {
+    color: #f0f0f2;
+
+    font-size: 22px;
+
+    margin: 0;
+}
+
+
+.chart-heading > i {
+    color: #666a73;
+
+    font-size: 13px;
+
+    margin-top: 4px;
+}
+
+
+/* =========================================
+   CHART CONTAINER
+========================================= */
+
+.chart-container {
+    position: relative;
+
+    height: 280px;
+
+    width: 100%;
+}
+/* =========================================
+   DRIVER RESULTS TABLE
+========================================= */
+
+.driver-results {
+
+    margin: 0 42px 50px 42px;
+
+    background-color: #111216;
+
+    border: 1px solid #292a2e;
+
+    padding: 24px 26px 20px;
+
+}
+
+
+/* =========================================
+   RESULTS HEADER
+========================================= */
+
+.results-header {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: flex-start;
+
+    margin-bottom: 25px;
+
+}
+
+
+.results-label {
+
+    color: #737887;
+
+    font-size: 10px;
+
+    letter-spacing: 2px;
+
+    margin-bottom: 10px;
+
+}
+
+
+.results-header h2 {
+
+    color: #f0f0f2;
+
+    font-size: 22px;
+
+    margin: 0;
+
+}
+
+
+.results-header > i {
+
+    color: #666a73;
+
+    font-size: 13px;
+
+    margin-top: 4px;
+
+}
+
+
+/* =========================================
+   TABLE
+========================================= */
+
+.results-table {
+
+    width: 100%;
+
+}
+
+
+/* =========================================
+   TABLE ROW
+========================================= */
+
+.table-row {
+
+    min-height: 52px;
+
+    display: grid;
+
+    grid-template-columns:
+        1.2fr
+        1.5fr
+        0.75fr
+        0.75fr
+        0.9fr
+        0.75fr;
+
+    align-items: center;
+
+    border-bottom: 1px solid #292a2e;
+
+    color: #8d919b;
+
+    font-size: 13px;
+
+}
+
+
+/* =========================================
+   TABLE HEADER
+========================================= */
+
+.table-head {
+
+    min-height: 40px;
+
+    color: #737887;
+
+    font-size: 9px;
+
+    letter-spacing: 1.5px;
+
+    border-bottom: 1px solid #292a2e;
+
+}
+
+
+/* =========================================
+   DRIVER NAME
+========================================= */
+
+.driver-name {
+
+    color: #f0f0f2;
+
+    font-weight: 600;
+
+}
+
+
+/* =========================================
+   POINTS
+========================================= */
+
+.points {
+
+    color: #f0f0f2;
+
+    font-weight: 700;
+
+}
+
+
+/* =========================================
+   CHANGE
+========================================= */
+
+.change {
+
+    font-weight: 600;
+
+}
+
+
+.change.positive {
+
+    color: #00d9c7;
+
+}
+
+
+.change.negative {
+
+    color: #ff2115;
+
+}
+
+
+/* =========================================
+   HOVER
+========================================= */
+
+.table-row:not(.table-head):hover {
+
+    background-color: #17181c;
+
+}

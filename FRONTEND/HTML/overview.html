@@ -1,0 +1,698 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>F1 Overview</title>
+
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <link rel="stylesheet" href="../CSS/overview.css">
+    <link rel="stylesheet" href="../CSS/raceanalysis.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+
+    <div class="overview-page">
+
+        <!-- ================= SIDEBAR ================= -->
+
+        <aside class="sidebar">
+
+            <!-- Logo + Brand -->
+            <div class="brand">
+
+                <div class="logo-box">
+                    <!-- YOU WILL ADD YOUR F1 LOGO HERE -->
+                    F1
+                </div>
+
+                <div class="brand-text">
+                    <h2>APEX DATA</h2>
+                    <p>Telemetry Lab</p>
+                </div>
+
+            </div>
+
+
+            <!-- Workspace -->
+            <div class="workspace">
+
+                <div class="workspace-title">
+                    <span>WORKSPACE</span>
+                </div>
+
+
+                <!-- Sidebar Navigation -->
+                <nav class="side-nav">
+
+                    <a href="../HTML/FRONTEND.HTML">
+                        <i class="fa-solid fa-house"></i>
+                        <span class="nav-number">00</span>
+                        <span>Home</span>
+                    </a>
+
+
+                    <a href="../HTML/overview.html" class="active">
+                        <i class="fa-solid fa-chart-column"></i>
+                        <span class="nav-number">01</span>
+                        <span>Overview</span>
+                    </a>
+
+
+                    <a href="../HTML/raceanalysis.html">
+                    <i class="fa-regular fa-flag"></i>
+                    <span class="nav-number">02</span>
+                    Race Analysis
+                    </a>
+
+
+                    <a href="../HTML/driveranalysis.html">
+                        <i class="fa-solid fa-car-side"></i>
+                        <span class="nav-number">03</span>
+                        <span>Driver Analysis</span>
+                    </a>
+
+
+                    <a href="../HTML/strategyanalysis.html">
+                        <i class="fa-solid fa-layer-group"></i>
+                        <span class="nav-number">04</span>
+                        <span>Strategy Analysis</span>
+                    </a>
+
+
+                    <a href="../HTML/telemetry.html">
+                        <i class="fa-solid fa-wave-square"></i>
+                        <span class="nav-number">05</span>
+                        <span>Telemetry</span>
+                    </a>
+
+
+                    <a href="../HTML/statistics.html">
+                        <i class="fa-solid fa-gauge-high"></i>
+                        <span class="nav-number">06</span>
+                        <span>Statistics</span>
+                    </a>
+
+
+                </nav>
+
+            </div>
+
+        </aside>
+
+
+
+        <!-- ================= MAIN AREA ================= -->
+
+        <main class="main-content">
+
+
+            <!-- TOP BAR -->
+
+            <header class="top-bar">
+
+                <div class="breadcrumb">
+
+                    <span>RESEARCH PROJECT</span>
+
+                    <b>/</b>
+
+                    <strong>Overview</strong>
+
+                </div>
+
+            </header>
+
+
+
+            <!-- ================= OVERVIEW HEADER ================= -->
+
+            <section class="overview-header">
+
+                <div class="header-left">
+
+                    <p class="section-label">
+                        FORMULA 1 PERFORMANCE PRO
+                    </p>
+
+
+                    <h1>
+                        Race intelligence, at a glance.
+                    </h1>
+
+
+                    <p class="description">
+                        How do race strategies influence performance?
+                        Explore the answer through clearly marked sample data.
+                    </p>
+
+                </div>
+
+
+                <div class="updated">
+
+                    <p>LAST UPDATED</p>
+
+                    <strong>JUST NOW</strong>
+
+                </div>
+
+            </section>
+            <!-- FILTERS -->
+
+            <section class="filters">
+
+                <div class="filter-title">
+                    <i class="fa-solid fa-filter"></i>
+                    <span>FILTERS</span>
+                </div>
+
+
+             <!-- Race -->
+            <div class="filter-box">
+
+             <label>Race</label>
+
+                <select id="raceFilter">
+                    <option>All Races</option>
+                    <option>Monaco Grand Prix</option>
+                    <option>British Grand Prix</option>
+                    <option>Italian Grand Prix</option>
+                </select>
+
+            </div>
+
+
+            <!-- Driver -->
+            <div class="filter-box">
+
+                <label>Driver</label>
+
+                <select>
+                    <option>All Drivers</option>
+                    <option>A. Rossi</option>
+                    <option>L. Chen</option>
+                    <option>M. Silva</option>
+                    <option>E. Novak</option>
+                    <option>T. Williams</option>
+                    <option>N. Patel</option>
+                    <option>J. Laurent</option>
+                    <option>R. Costa</option>
+                    <option>K. Ito</option>
+                    <option>S. Berg</option>
+                    <option>D. Okafor</option>
+                    <option>P. Müller</option>
+                    <option>H. Singh</option>
+                    <option>G. Martin</option>
+                    <option>Y. Kim</option>
+                    <option>B. Carter</option>
+                    <option>F. Moretti</option>
+                    <option>I. Novak</option>
+                    <option>C. Silva</option>
+                </select>
+
+            </div>
+
+
+            <!-- Team -->
+            <div class="filter-box">
+
+            <label>Team</label>
+
+                <select id="teamFilter">
+                    <option>All Teams</option>
+                    <option>Scuderia Nord</option>
+                    <option>Apex Racing</option>
+                    <option>Vector GP</option>
+                    <option>Orion Motorsport</option>
+                    <option>Pinnacle Racing</option>
+                    <option>Atlas GP</option>
+                </select>
+
+            </div>
+
+
+            <!-- Tyre -->
+            <div class="filter-box">
+
+            <label>Tyre</label>
+
+                <select id="tyreFilter">
+                <option>All Tyres</option>
+                <option>Soft</option>
+                <option>Medium</option>
+                <option>Hard</option>
+                </select>
+
+            </div>
+
+            </section>
+            <!-- STATISTICS CARDS -->
+
+<section class="stats-cards">
+
+    <!-- Races Covered -->
+    <div class="stat-card">
+
+        <div class="stat-icon">
+            <i class="fa-regular fa-flag"></i>
+        </div>
+
+        <div class="stat-label">
+            Races covered
+        </div>
+
+        <div class="stat-value">
+            3
+        </div>
+
+        <div class="stat-description">
+            vs dataset average
+        </div>
+
+    </div>
+
+
+    <!-- Drivers Tracked -->
+    <div class="stat-card">
+
+        <div class="stat-icon">
+            <i class="fa-solid fa-car-side"></i>
+        </div>
+
+        <div class="stat-label">
+            Drivers tracked
+        </div>
+
+        <div class="stat-value">
+            22
+        </div>
+
+        <div class="stat-description">
+            vs dataset average
+        </div>
+
+    </div>
+
+
+    <!-- Lap Records -->
+    <div class="stat-card">
+
+        <div class="stat-icon">
+            <i class="fa-solid fa-wave-square"></i>
+        </div>
+
+        <div class="stat-label">
+            Lap records
+        </div>
+
+        <div class="stat-value">
+            3,762
+        </div>
+
+        <div class="stat-description">
+            vs dataset average
+        </div>
+
+    </div>
+
+
+    <!-- Average Pit Stops -->
+    <div class="stat-card">
+
+        <div class="stat-icon">
+            <i class="fa-solid fa-gauge-high"></i>
+        </div>
+
+        <div class="stat-label">
+            Avg pit stops
+        </div>
+
+        <div class="stat-value">
+            2.77
+        </div>
+
+        <div class="stat-description">
+            vs dataset average
+        </div>
+
+    </div>
+
+
+    <!-- Fastest Lap -->
+    <div class="stat-card">
+
+        <div class="stat-icon">
+            <i class="fa-solid fa-bullseye"></i>
+        </div>
+
+        <div class="stat-label">
+            Fastest lap
+        </div>
+
+        <div class="stat-value">
+            74.402s
+        </div>
+
+        <div class="stat-description">
+            vs dataset average
+        </div>
+
+    </div>
+
+
+    <!-- Average Finish -->
+    <div class="stat-card">
+
+        <div class="stat-icon">
+            <i class="fa-solid fa-chart-column"></i>
+        </div>
+
+        <div class="stat-label">
+            Avg finish
+        </div>
+
+        <div class="stat-value">
+            11.5
+        </div>
+
+        <div class="stat-description">
+            vs dataset average
+        </div>
+
+    </div>
+
+</section>
+<!-- =========================================
+     CHARTS
+========================================= -->
+
+<section class="charts-grid">
+
+
+    <!-- 1. FINISHING POSITION -->
+
+    <div class="chart-card">
+
+        <div class="chart-heading">
+
+            <div>
+                <p class="chart-label">
+                    RANKING / DRIVER
+                </p>
+
+                <h2>
+                    Finishing position
+                </h2>
+            </div>
+
+            <i class="fa-solid fa-sliders"></i>
+
+        </div>
+
+        <div class="chart-container">
+            <canvas id="finishingChart"></canvas>
+        </div>
+
+    </div>
+
+
+
+    <!-- 2. START VS FINISH -->
+
+    <div class="chart-card">
+
+        <div class="chart-heading">
+
+            <div>
+                <p class="chart-label">
+                    COMPARISON / POSITION
+                </p>
+
+                <h2>
+                    Start vs finish
+                </h2>
+            </div>
+
+            <i class="fa-solid fa-sliders"></i>
+
+        </div>
+
+        <div class="chart-container">
+            <canvas id="startFinishChart"></canvas>
+        </div>
+
+    </div>
+
+
+
+    <!-- 3. POINTS SCORED -->
+
+    <div class="chart-card">
+
+        <div class="chart-heading">
+
+            <div>
+                <p class="chart-label">
+                    OUTPUT / SCORE
+                </p>
+
+                <h2>
+                    Points scored
+                </h2>
+            </div>
+
+            <i class="fa-solid fa-sliders"></i>
+
+        </div>
+
+        <div class="chart-container">
+            <canvas id="pointsChart"></canvas>
+        </div>
+
+    </div>
+
+
+
+    <!-- 4. POSITION GAIN / LOSS -->
+
+    <div class="chart-card">
+
+        <div class="chart-heading">
+
+            <div>
+                <p class="chart-label">
+                    DELTA / RACE
+                </p>
+
+                <h2>
+                    Position gain / loss
+                </h2>
+            </div>
+
+            <i class="fa-solid fa-sliders"></i>
+
+        </div>
+
+        <div class="chart-container">
+            <canvas id="positionChart"></canvas>
+        </div>
+
+    </div>
+
+
+</section>
+<!-- =========================================
+     DRIVER RESULTS TABLE
+========================================= -->
+
+<section class="driver-results">
+
+    <div class="results-header">
+
+        <div>
+            <p class="results-label">TABLE / DRIVER-RACE</p>
+            <h2>Driver results</h2>
+        </div>
+
+        <i class="fa-solid fa-sliders"></i>
+
+    </div>
+
+
+    <div class="results-table">
+
+        <div class="table-row table-head">
+
+            <div>DRIVER</div>
+            <div>TEAM</div>
+            <div>START</div>
+            <div>FINISH</div>
+            <div>CHANGE</div>
+            <div>POINTS</div>
+
+        </div>
+
+
+        <div class="table-row">
+
+            <div class="driver-name">A. Rossi</div>
+            <div>Scuderia Nord</div>
+            <div>1</div>
+            <div>1</div>
+            <div class="change positive">0</div>
+            <div class="points">23</div>
+
+        </div>
+
+
+        <div class="table-row">
+
+            <div class="driver-name">L. Chen</div>
+            <div>Apex Racing</div>
+            <div>8</div>
+            <div>7</div>
+            <div class="change positive">+1</div>
+            <div class="points">5</div>
+
+        </div>
+
+
+        <div class="table-row">
+
+            <div class="driver-name">M. Silva</div>
+            <div>Vector GP</div>
+            <div>15</div>
+            <div>15</div>
+            <div class="change positive">0</div>
+            <div class="points">0</div>
+
+        </div>
+
+
+        <div class="table-row">
+
+            <div class="driver-name">E. Novak</div>
+            <div>Orion Motorsport</div>
+            <div>22</div>
+            <div>22</div>
+            <div class="change positive">0</div>
+            <div class="points">0</div>
+
+        </div>
+
+
+        <div class="table-row">
+
+            <div class="driver-name">T. Williams</div>
+            <div>Pinnacle Racing</div>
+            <div>7</div>
+            <div>9</div>
+            <div class="change negative">-2</div>
+            <div class="points">0</div>
+
+        </div>
+
+
+        <div class="table-row">
+
+            <div class="driver-name">N. Patel</div>
+            <div>Atlas GP</div>
+            <div>14</div>
+            <div>12</div>
+            <div class="change positive">+2</div>
+            <div class="points">0</div>
+
+        </div>
+
+
+        <div class="table-row">
+
+            <div class="driver-name">J. Laurent</div>
+            <div>Scuderia Nord</div>
+            <div>21</div>
+            <div>20</div>
+            <div class="change positive">+1</div>
+            <div class="points">0</div>
+
+        </div>
+
+
+        <div class="table-row">
+
+            <div class="driver-name">R. Costa</div>
+            <div>Apex Racing</div>
+            <div>6</div>
+            <div>6</div>
+            <div class="change positive">0</div>
+            <div class="points">8</div>
+
+        </div>
+
+
+        <div class="table-row">
+
+            <div class="driver-name">K. Ito</div>
+            <div>Vector GP</div>
+            <div>13</div>
+            <div>14</div>
+            <div class="change negative">-1</div>
+            <div class="points">0</div>
+
+        </div>
+
+
+        <div class="table-row">
+
+            <div class="driver-name">S. Berg</div>
+            <div>Orion Motorsport</div>
+            <div>20</div>
+            <div>22</div>
+            <div class="change negative">-2</div>
+            <div class="points">0</div>
+
+        </div>
+
+
+        <div class="table-row">
+
+            <div class="driver-name">D. Okafor</div>
+            <div>Pinnacle Racing</div>
+            <div>5</div>
+            <div>3</div>
+            <div class="change positive">+2</div>
+            <div class="points">17</div>
+
+        </div>
+
+
+        <div class="table-row">
+
+            <div class="driver-name">P. Müller</div>
+            <div>Atlas GP</div>
+            <div>12</div>
+            <div>11</div>
+            <div class="change positive">+1</div>
+            <div class="points">0</div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+        </main>
+
+    </div>
+<script src="../../BACKEND/JAVASCRIPT/script.js"></script>
+<script src="../../BACKEND/JAVASCRIPT/raceanalysis.js"></script>
+</body>
+
+</html>

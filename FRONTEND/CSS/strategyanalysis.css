@@ -1,0 +1,846 @@
+/* =========================================================
+   RESET
+========================================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+/* =========================================================
+   ROOT
+========================================================= */
+
+:root {
+    --bg: #08090b;
+    --sidebar: #0b0c0f;
+    --card: #111216;
+    --border: #292c33;
+
+    --text: #f4f4f5;
+    --muted: #72809a;
+
+    --red: #ff160d;
+    --orange: #ffb400;
+    --cyan: #00d8cf;
+}
+
+
+/* =========================================================
+   BODY
+========================================================= */
+
+body {
+    background: var(--bg);
+    color: var(--text);
+
+    font-family: "Barlow Condensed", sans-serif;
+
+    min-height: 100vh;
+}
+
+
+/* =========================================================
+   APP
+========================================================= */
+
+.app {
+    display: flex;
+
+    width: 100%;
+    min-height: 100vh;
+}
+
+
+/* =========================================================
+   SIDEBAR
+========================================================= */
+
+.sidebar {
+    width: 270px;
+    min-width: 270px;
+
+    height: 100vh;
+
+    background: var(--sidebar);
+
+    border-right: 1px solid #24262c;
+
+    position: fixed;
+
+    left: 0;
+    top: 0;
+    bottom: 0;
+
+    overflow-y: auto;
+
+    z-index: 1000;
+}
+
+
+/* =========================================================
+   BRAND
+========================================================= */
+
+.brand {
+    display: flex;
+
+    align-items: center;
+
+    gap: 15px;
+
+    padding: 30px 25px;
+
+    border-bottom: 1px solid #24262c;
+}
+
+
+/* =========================================================
+   F1 LOGO
+========================================================= */
+
+.logo-box {
+    width: 48px;
+    height: 48px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    background: var(--red);
+
+    color: white;
+
+    font-family: Arial, sans-serif;
+
+    font-size: 18px;
+
+    font-weight: bold;
+
+    transform: skew(-10deg);
+}
+
+
+/* =========================================================
+   BRAND TEXT
+========================================================= */
+
+.brand-text h2 {
+    font-size: 20px;
+
+    letter-spacing: 1px;
+
+    font-weight: 600;
+}
+
+.brand-text p {
+    color: #68758c;
+
+    font-family: "Roboto Mono", monospace;
+
+    font-size: 10px;
+
+    margin-top: 3px;
+
+    letter-spacing: 1px;
+}
+
+
+/* =========================================================
+   WORKSPACE
+========================================================= */
+
+.workspace {
+    padding: 30px 15px;
+}
+
+
+/* =========================================================
+   WORKSPACE TITLE
+========================================================= */
+
+.workspace-title {
+    color: #64718a;
+
+    font-family: "Roboto Mono", monospace;
+
+    font-size: 11px;
+
+    letter-spacing: 2px;
+
+    padding: 0 12px;
+
+    margin-bottom: 18px;
+}
+
+
+/* =========================================================
+   SIDEBAR NAV
+========================================================= */
+
+.side-nav {
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 5px;
+}
+
+
+/* =========================================================
+   NAV LINKS
+========================================================= */
+
+.side-nav a {
+    display: flex;
+
+    align-items: center;
+
+    gap: 12px;
+
+    min-height: 48px;
+
+    padding: 0 12px;
+
+    color: #7c879b;
+
+    text-decoration: none;
+
+    border-left: 2px solid transparent;
+
+    transition: all 0.2s ease;
+}
+
+
+/* =========================================================
+   NAV HOVER
+========================================================= */
+
+.side-nav a:hover {
+    color: white;
+
+    background: #121419;
+}
+
+
+/* =========================================================
+   ACTIVE NAV
+========================================================= */
+
+.side-nav a.active {
+    color: white;
+
+    background: #15171c;
+
+    border-left: 2px solid var(--red);
+}
+
+
+/* =========================================================
+   NAV ICON
+========================================================= */
+
+.side-nav i {
+    width: 20px;
+
+    text-align: center;
+
+    font-size: 15px;
+}
+
+
+/* =========================================================
+   NAV NUMBER
+========================================================= */
+
+.nav-number {
+    color: #596477;
+
+    font-family: "Roboto Mono", monospace;
+
+    font-size: 11px;
+
+    min-width: 22px;
+}
+
+
+/* =========================================================
+   ACTIVE NUMBER
+========================================================= */
+
+.side-nav a.active .nav-number {
+    color: var(--red);
+}
+
+
+/* =========================================================
+   MAIN CONTENT
+========================================================= */
+
+.main-content {
+    margin-left: 270px;
+
+    width: calc(100% - 270px);
+
+    min-height: 100vh;
+
+    background:
+        radial-gradient(
+            circle at 80% 0%,
+            rgba(35, 37, 47, 0.35),
+            transparent 35%
+        ),
+        var(--bg);
+}
+
+
+/* =========================================================
+   TOP BAR
+========================================================= */
+
+.topbar {
+    height: 88px;
+
+    border-bottom: 1px solid #25272d;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    padding: 0 55px;
+}
+
+
+/* =========================================================
+   BREADCRUMB
+========================================================= */
+
+.breadcrumb {
+    display: flex;
+
+    align-items: center;
+
+    gap: 17px;
+
+    font-size: 15px;
+}
+
+.breadcrumb span {
+    color: #64738d;
+
+    font-family: "Roboto Mono", monospace;
+
+    font-size: 13px;
+}
+
+.breadcrumb b {
+    color: #596171;
+}
+
+.breadcrumb strong {
+    color: white;
+
+    font-size: 17px;
+}
+
+
+/* =========================================================
+   TOP ACTIONS
+========================================================= */
+
+.top-actions {
+    display: flex;
+
+    align-items: center;
+
+    gap: 15px;
+}
+
+
+/* =========================================================
+   DEMO BUTTON
+========================================================= */
+
+.demo-btn {
+    height: 36px;
+
+    background: transparent;
+
+    border: 1px solid #644f1a;
+
+    color: var(--orange);
+
+    padding: 0 13px;
+
+    font-family: "Roboto Mono", monospace;
+
+    font-size: 13px;
+
+    cursor: pointer;
+}
+
+.demo-btn span {
+    display: inline-block;
+
+    width: 7px;
+    height: 7px;
+
+    background: var(--orange);
+
+    border-radius: 50%;
+
+    margin-right: 8px;
+}
+
+
+/* =========================================================
+   REFRESH BUTTON
+========================================================= */
+
+.refresh-btn {
+    border: none;
+
+    background: transparent;
+
+    color: #737983;
+
+    font-size: 28px;
+
+    cursor: pointer;
+}
+
+
+/* =========================================================
+   PAGE HEADING
+========================================================= */
+
+.page-heading {
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: flex-end;
+
+    padding: 60px 55px 0;
+
+    margin-bottom: 38px;
+}
+
+
+/* =========================================================
+   LABELS
+========================================================= */
+
+.eyebrow,
+.card-label,
+.signal-title {
+    color: #73809a;
+
+    font-family: "Roboto Mono", monospace;
+
+    letter-spacing: 2px;
+
+    font-size: 13px;
+}
+
+.eyebrow {
+    margin-bottom: 22px;
+}
+
+
+/* =========================================================
+   PAGE TITLE
+========================================================= */
+
+.page-heading h1 {
+    font-size: 48px;
+
+    line-height: 1;
+
+    font-weight: 600;
+
+    margin-bottom: 17px;
+}
+
+.page-heading p {
+    color: #73829a;
+
+    font-family: Arial, sans-serif;
+
+    font-size: 16px;
+}
+
+
+/* =========================================================
+   UPDATED
+========================================================= */
+
+.updated {
+    text-align: right;
+
+    margin-bottom: 4px;
+}
+
+.updated span {
+    display: block;
+
+    color: #64718a;
+
+    font-family: "Roboto Mono", monospace;
+
+    font-size: 12px;
+
+    margin-bottom: 8px;
+}
+
+.updated strong {
+    color: var(--cyan);
+
+    font-family: "Roboto Mono", monospace;
+
+    font-size: 12px;
+}
+
+
+/* =========================================================
+   RESEARCH SIGNAL
+========================================================= */
+
+.research-signal {
+    min-height: 96px;
+
+    background: #0d1919;
+
+    border-left: 2px solid var(--cyan);
+
+    display: flex;
+
+    align-items: center;
+
+    padding: 22px 25px;
+
+    margin: 0 55px 27px;
+}
+
+.signal-icon {
+    color: var(--cyan);
+
+    font-size: 32px;
+
+    width: 42px;
+
+    margin-right: 25px;
+}
+
+.signal-title {
+    margin-bottom: 12px;
+}
+
+.research-signal p {
+    color: #d5d9df;
+
+    font-family: Arial, sans-serif;
+
+    font-size: 15px;
+}
+
+
+/* =========================================================
+   CHART GRID
+========================================================= */
+
+.chart-grid {
+    display: grid;
+
+    grid-template-columns: 1fr 1fr;
+
+    gap: 17px;
+
+    margin: 0 55px 30px;
+}
+
+
+/* =========================================================
+   CARDS
+========================================================= */
+
+.chart-card,
+.pit-card {
+    background: var(--card);
+
+    border: 1px solid var(--border);
+}
+
+
+/* =========================================================
+   CARD HEADER
+========================================================= */
+
+.card-header {
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: flex-start;
+
+    padding: 32px 25px 0;
+}
+
+.card-header h2 {
+    font-size: 26px;
+
+    font-weight: 600;
+
+    margin-top: 13px;
+}
+
+.settings-icon {
+    color: #686d78;
+
+    font-size: 18px;
+}
+
+
+/* =========================================================
+   CHART
+========================================================= */
+
+.chart-container {
+    height: 365px;
+
+    padding: 12px 28px 25px;
+}
+
+.chart-container canvas {
+    width: 100% !important;
+
+    height: 100% !important;
+}
+
+
+/* =========================================================
+   PIT STOP CARD
+========================================================= */
+
+.pit-card {
+    margin: 0 55px 30px;
+}
+
+.pit-card .card-header {
+    padding-bottom: 25px;
+}
+
+
+/* =========================================================
+   STATS GRID
+========================================================= */
+
+.stats-grid {
+    display: grid;
+
+    grid-template-columns: repeat(4, 1fr);
+
+    padding: 0 20px 25px;
+}
+
+
+/* =========================================================
+   STAT
+========================================================= */
+
+.stat {
+    min-height: 75px;
+
+    padding: 5px 22px;
+
+    border-right: 1px solid #2b2d33;
+}
+
+.stat:last-child {
+    border-right: none;
+}
+
+.stat span {
+    display: block;
+
+    color: #7c879c;
+
+    font-family: Arial, sans-serif;
+
+    font-size: 13px;
+
+    margin-bottom: 13px;
+}
+
+.stat strong {
+    color: #f5f5f6;
+
+    font-size: 31px;
+
+    font-weight: 600;
+}
+
+
+/* =========================================================
+   RESPONSIVE - 1000px
+========================================================= */
+
+@media (max-width: 1000px) {
+
+    .sidebar {
+        width: 230px;
+
+        min-width: 230px;
+    }
+
+    .main-content {
+        margin-left: 230px;
+
+        width: calc(100% - 230px);
+    }
+
+    .chart-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .stats-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .research-signal,
+    .chart-grid,
+    .pit-card {
+        margin-left: 30px;
+
+        margin-right: 30px;
+    }
+
+    .page-heading {
+        padding-left: 30px;
+
+        padding-right: 30px;
+    }
+
+    .topbar {
+        padding-left: 30px;
+
+        padding-right: 30px;
+    }
+}
+
+
+/* =========================================================
+   RESPONSIVE - 700px
+========================================================= */
+
+@media (max-width: 700px) {
+
+    .app {
+        flex-direction: column;
+    }
+
+    .sidebar {
+        position: relative;
+
+        width: 100%;
+
+        min-width: 100%;
+
+        height: auto;
+
+        min-height: auto;
+    }
+
+    .main-content {
+        margin-left: 0;
+
+        width: 100%;
+    }
+
+    .side-nav {
+        display: grid;
+
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .page-heading {
+        flex-direction: column;
+
+        align-items: flex-start;
+
+        gap: 25px;
+    }
+
+    .updated {
+        text-align: left;
+    }
+
+    .topbar {
+        padding: 0 20px;
+    }
+
+    .research-signal,
+    .chart-grid,
+    .pit-card {
+        margin-left: 20px;
+
+        margin-right: 20px;
+    }
+
+    .page-heading {
+        padding-left: 20px;
+
+        padding-right: 20px;
+    }
+
+    .stats-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .stat {
+        border-right: none;
+
+        border-bottom: 1px solid #2b2d33;
+
+        padding: 15px 10px;
+    }
+}
+
+
+/* =========================================================
+   RESPONSIVE - 500px
+========================================================= */
+
+@media (max-width: 500px) {
+
+    .page-heading h1 {
+        font-size: 40px;
+    }
+
+    .breadcrumb span {
+        display: none;
+    }
+
+    .top-actions {
+        gap: 5px;
+    }
+
+    .demo-btn {
+        display: none;
+    }
+
+    .chart-container {
+        height: 300px;
+
+        padding: 10px;
+    }
+
+    .side-nav {
+        grid-template-columns: 1fr;
+    }
+}

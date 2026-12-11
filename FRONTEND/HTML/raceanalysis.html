@@ -1,0 +1,523 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Race Analysis</title>
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <!-- Race Analysis CSS -->
+    <link rel="stylesheet" href="../CSS/raceanalysis.css">
+
+    <!-- Chart.js -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+
+<div class="page">
+
+    <!-- =========================================
+         SIDEBAR
+    ========================================== -->
+
+    <aside class="sidebar">
+
+        <div class="brand">
+
+            <div class="logo-box">
+                F1
+            </div>
+
+            <div class="brand-text">
+                <h2>APEX DATA</h2>
+                <p>Telemetry Lab</p>
+            </div>
+
+        </div>
+
+
+        <div class="workspace">
+
+            <div class="workspace-title">
+                <span>WORKSPACE</span>
+            </div>
+
+
+            <nav class="side-nav">
+
+                <a href="../HTML/FRONTEND.HTML">
+                    <i class="fa-solid fa-house"></i>
+                    <span class="nav-number">00</span>
+                    Home
+                </a>
+
+
+                <a href="../HTML/overview.html">
+                    <i class="fa-solid fa-chart-simple"></i>
+                    <span class="nav-number">01</span>
+                    Overview
+                </a>
+
+
+                <a href="../HTML/raceanalysis.html" class="active">
+                    <i class="fa-regular fa-flag"></i>
+                    <span class="nav-number">02</span>
+                    Race Analysis
+                </a>
+
+
+                <a href="../HTML/driveranalysis.html">
+                    <i class="fa-solid fa-car"></i>
+                    <span class="nav-number">03</span>
+                    Driver Analysis
+                </a>
+
+
+                <a href="../HTML/strategyanalysis.html">
+                    <i class="fa-solid fa-layer-group"></i>
+                    <span class="nav-number">04</span>
+                    Strategy Analysis
+                </a>
+
+
+                <a href="../HTML/telemetry.html">
+                    <i class="fa-solid fa-wave-square"></i>
+                    <span class="nav-number">05</span>
+                    Telemetry
+                </a>
+
+
+                <a href="../HTML/statistics.html">
+                    <i class="fa-solid fa-gauge"></i>
+                    <span class="nav-number">06</span>
+                    Statistics
+                </a>
+
+
+                
+
+            </nav>
+
+        </div>
+
+    </aside>
+
+
+    <!-- =========================================
+         MAIN CONTENT
+    ========================================== -->
+
+    <main class="main-content">
+
+
+        <!-- TOP BAR -->
+
+        <div class="top-bar">
+
+            <div class="breadcrumb">
+
+                <span>RESEARCH PROJECT</span>
+
+                <b>/</b>
+
+                <strong>Race Analysis</strong>
+
+            </div>
+
+
+           
+
+        </div>
+
+
+
+        <!-- =========================================
+             PAGE HEADER
+        ========================================== -->
+
+        <section class="page-header">
+
+            <div class="header-left">
+
+                <div class="section-label">
+                    FORMULA 1 PERFORMANCE PRO
+                </div>
+
+                <h1>Race Analysis</h1>
+
+                <p>
+                    How do race strategies influence performance?
+                    Explore the answer through clearly marked sample data.
+                </p>
+
+            </div>
+
+
+            <div class="updated">
+
+                <span>LAST UPDATED</span>
+
+                <strong>JUST NOW</strong>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =========================================
+             RACE SELECTOR
+        ========================================== -->
+
+        <section class="race-selector">
+
+            <div class="race-select-box">
+
+                <label for="raceSelect">Race</label>
+
+                <select id="raceSelect">
+
+                    <option value="monaco">monaco</option>
+                    <option value="silverstone">silverstone</option>
+                    <option value="spa">spa</option>
+
+                </select>
+
+            </div>
+
+
+            <div class="race-info">
+
+                <i class="fa-regular fa-flag"></i>
+
+                <strong id="raceName">
+                    Monaco Grand Prix
+                </strong>
+
+                <span id="raceDetails">
+                    Circuit de Monaco · 57 laps
+                </span>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =========================================
+             SUMMARY CARDS
+        ========================================== -->
+
+        <section class="race-stats">
+
+
+            <div class="race-stat-card">
+
+                <span class="stat-title">
+                    Winner
+                </span>
+
+                <strong id="winner">
+                    A. Rossi
+                </strong>
+
+            </div>
+
+
+            <div class="race-stat-card">
+
+                <span class="stat-title">
+                    Fastest lap
+                </span>
+
+                <strong id="fastestLap">
+                    74.402s
+                </strong>
+
+            </div>
+
+
+            <div class="race-stat-card">
+
+                <span class="stat-title">
+                    Drivers
+                </span>
+
+                <strong id="drivers">
+                    22
+                </strong>
+
+            </div>
+
+
+            <div class="race-stat-card">
+
+                <span class="stat-title">
+                    Avg lap
+                </span>
+
+                <strong id="avgLap">
+                    80.76s
+                </strong>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =========================================
+             CHARTS
+        ========================================== -->
+
+        <section class="charts-grid">
+
+
+            <!-- FINISHING ORDER -->
+
+            <div class="chart-card">
+
+                <div class="chart-heading">
+
+                    <div>
+
+                        <div class="chart-label">
+                            RACE / RESULTS
+                        </div>
+
+                        <h2>
+                            Finishing order
+                        </h2>
+
+                    </div>
+
+                    <i class="fa-solid fa-sliders"></i>
+
+                </div>
+
+
+                <div class="chart-container">
+
+                    <canvas id="finishingOrderChart"></canvas>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- POSITION PROGRESSION -->
+
+            <div class="chart-card">
+
+                <div class="chart-heading">
+
+                    <div>
+
+                        <div class="chart-label">
+                            LAP / TRACE
+                        </div>
+
+                        <h2>
+                            Position progression
+                        </h2>
+
+                    </div>
+
+                    <i class="fa-solid fa-sliders"></i>
+
+                </div>
+
+
+                <div class="chart-container">
+
+                    <canvas id="positionProgressionChart"></canvas>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =========================================
+             RACE RESULTS TABLE
+        ========================================== -->
+
+        <section class="results-section">
+
+            <div class="results-heading">
+
+                <div>
+
+                    <div class="chart-label">
+                        TABLE / COMPARISON
+                    </div>
+
+                    <h2>
+                        Race results
+                    </h2>
+
+                </div>
+
+                <i class="fa-solid fa-sliders"></i>
+
+            </div>
+
+
+            <div class="table-wrapper">
+
+                <table>
+
+                    <thead>
+
+                        <tr>
+
+                            <th>DRIVER</th>
+                            <th>TEAM</th>
+                            <th>START</th>
+                            <th>FINISH</th>
+                            <th>CHANGE</th>
+                            <th>POINTS</th>
+
+                        </tr>
+
+                    </thead>
+
+
+                    <tbody id="resultsTable">
+
+                        <tr>
+                            <td>A. Rossi</td>
+                            <td>Scuderia Nord</td>
+                            <td>1</td>
+                            <td>1</td>
+                            <td class="positive">0</td>
+                            <td class="points">23</td>
+                        </tr>
+
+                        <tr>
+                            <td>F. Moretti</td>
+                            <td>Pinnacle Racing</td>
+                            <td>3</td>
+                            <td>2</td>
+                            <td class="positive">+1</td>
+                            <td class="points">20</td>
+                        </tr>
+
+                        <tr>
+                            <td>D. Okafor</td>
+                            <td>Pinnacle Racing</td>
+                            <td>5</td>
+                            <td>3</td>
+                            <td class="positive">+2</td>
+                            <td class="points">17</td>
+                        </tr>
+
+                        <tr>
+                            <td>O. Jensen</td>
+                            <td>Apex Racing</td>
+                            <td>2</td>
+                            <td>4</td>
+                            <td class="negative">-2</td>
+                            <td class="points">14</td>
+                        </tr>
+
+                        <tr>
+                            <td>G. Martin</td>
+                            <td>Apex Racing</td>
+                            <td>4</td>
+                            <td>5</td>
+                            <td class="negative">-1</td>
+                            <td class="points">11</td>
+                        </tr>
+
+                        <tr>
+                            <td>R. Costa</td>
+                            <td>Apex Racing</td>
+                            <td>6</td>
+                            <td>6</td>
+                            <td class="positive">0</td>
+                            <td class="points">8</td>
+                        </tr>
+
+                        <tr>
+                            <td>L. Chen</td>
+                            <td>Apex Racing</td>
+                            <td>8</td>
+                            <td>7</td>
+                            <td class="positive">+1</td>
+                            <td class="points">5</td>
+                        </tr>
+
+                        <tr>
+                            <td>V. Shah</td>
+                            <td>Vector GP</td>
+                            <td>9</td>
+                            <td>7</td>
+                            <td class="positive">+2</td>
+                            <td class="points">5</td>
+                        </tr>
+
+                        <tr>
+                            <td>T. Williams</td>
+                            <td>Pinnacle Racing</td>
+                            <td>7</td>
+                            <td>9</td>
+                            <td class="negative">-2</td>
+                            <td class="points">0</td>
+                        </tr>
+
+                        <tr>
+                            <td>I. Novak</td>
+                            <td>Atlas GP</td>
+                            <td>10</td>
+                            <td>10</td>
+                            <td class="positive">0</td>
+                            <td class="points">0</td>
+                        </tr>
+
+                        <tr>
+                            <td>P. Müller</td>
+                            <td>Atlas GP</td>
+                            <td>12</td>
+                            <td>11</td>
+                            <td class="positive">+1</td>
+                            <td class="points">0</td>
+                        </tr>
+
+                        <tr>
+                            <td>N. Patel</td>
+                            <td>Atlas GP</td>
+                            <td>14</td>
+                            <td>12</td>
+                            <td class="positive">+2</td>
+                            <td class="points">0</td>
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </section>
+
+
+    </main>
+
+</div>
+
+
+<script src="../../BACKEND/JAVASCRIPT/raceanalysis.js"></script>
+
+</body>
+
+</html>

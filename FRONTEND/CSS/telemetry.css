@@ -1,0 +1,1250 @@
+/* =========================================================
+   RESET
+========================================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+/* =========================================================
+   ROOT
+========================================================= */
+
+:root {
+
+    --bg: #08090b;
+    --sidebar: #0b0c0f;
+    --card: #111216;
+
+    --border: #292c33;
+
+    --text: #f4f4f5;
+    --muted: #72809a;
+
+    --red: #ff160d;
+    --orange: #ffb400;
+    --cyan: #00d8cf;
+
+}
+
+
+/* =========================================================
+   BODY
+========================================================= */
+
+body {
+
+    background: var(--bg);
+
+    color: var(--text);
+
+    font-family:
+        "Barlow Condensed",
+        sans-serif;
+
+    min-height: 100vh;
+
+}
+
+
+/* =========================================================
+   APP
+========================================================= */
+
+.app {
+
+    display: flex;
+
+    min-height: 100vh;
+
+    width: 100%;
+
+}
+
+
+/* =========================================================
+   SIDEBAR
+========================================================= */
+
+.sidebar {
+
+    width: 270px;
+
+    min-width: 270px;
+
+    min-height: 100vh;
+
+    background: var(--sidebar);
+
+    border-right: 1px solid #24262c;
+
+    position: fixed;
+
+    left: 0;
+
+    top: 0;
+
+    bottom: 0;
+
+    overflow-y: auto;
+
+    z-index: 100;
+
+}
+
+
+/* =========================================================
+   BRAND
+========================================================= */
+
+.brand {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 15px;
+
+    padding: 30px 25px;
+
+    border-bottom: 1px solid #24262c;
+
+}
+
+
+.logo-box {
+
+    width: 48px;
+
+    height: 48px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    background: var(--red);
+
+    color: white;
+
+    font-family: Arial, sans-serif;
+
+    font-size: 18px;
+
+    font-weight: bold;
+
+    transform: skew(-10deg);
+
+}
+
+
+.brand-text h2 {
+
+    font-size: 20px;
+
+    letter-spacing: 1px;
+
+    font-weight: 600;
+
+}
+
+
+.brand-text p {
+
+    color: #68758c;
+
+    font-family: "Roboto Mono", monospace;
+
+    font-size: 10px;
+
+    margin-top: 3px;
+
+    letter-spacing: 1px;
+
+}
+
+
+/* =========================================================
+   WORKSPACE
+========================================================= */
+
+.workspace {
+
+    padding: 30px 15px;
+
+}
+
+
+.workspace-title {
+
+    color: #64718a;
+
+    font-family: "Roboto Mono", monospace;
+
+    font-size: 11px;
+
+    letter-spacing: 2px;
+
+    padding: 0 12px;
+
+    margin-bottom: 18px;
+
+}
+
+
+/* =========================================================
+   SIDEBAR NAVIGATION
+========================================================= */
+
+.side-nav {
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 5px;
+
+}
+
+
+.side-nav a {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 12px;
+
+    min-height: 48px;
+
+    padding: 0 12px;
+
+    color: #7c879b;
+
+    text-decoration: none;
+
+    border-left: 2px solid transparent;
+
+    transition: 0.2s ease;
+
+}
+
+
+.side-nav a:hover {
+
+    color: white;
+
+    background: #121419;
+
+}
+
+
+.side-nav a.active {
+
+    color: white;
+
+    background: #15171c;
+
+    border-left: 2px solid var(--red);
+
+}
+
+
+.side-nav i {
+
+    width: 20px;
+
+    text-align: center;
+
+    font-size: 15px;
+
+}
+
+
+.nav-number {
+
+    color: #596477;
+
+    font-family: "Roboto Mono", monospace;
+
+    font-size: 11px;
+
+    min-width: 22px;
+
+}
+
+
+.side-nav a.active .nav-number {
+
+    color: var(--red);
+
+}
+
+
+.side-nav a.active i {
+
+    color: white;
+
+}
+
+
+/* =========================================================
+   MAIN CONTENT
+========================================================= */
+
+.main-content {
+
+    margin-left: 270px;
+
+    width: calc(100% - 270px);
+
+    min-height: 100vh;
+
+    background:
+
+        radial-gradient(
+            circle at 80% 0%,
+            rgba(35, 37, 47, 0.35),
+            transparent 35%
+        ),
+
+        var(--bg);
+
+}
+
+
+/* =========================================================
+   TOP BAR
+========================================================= */
+
+.topbar {
+
+    height: 88px;
+
+    border-bottom: 1px solid #25272d;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    padding: 0 55px;
+
+}
+
+
+.breadcrumb {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 17px;
+
+}
+
+
+.breadcrumb span {
+
+    color: #64738d;
+
+    font-family: "Roboto Mono", monospace;
+
+    font-size: 13px;
+
+}
+
+
+.breadcrumb b {
+
+    color: #596171;
+
+}
+
+
+.breadcrumb strong {
+
+    color: white;
+
+    font-size: 17px;
+
+}
+
+
+/* =========================================================
+   TOP ACTIONS
+========================================================= */
+
+.top-actions {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 15px;
+
+}
+
+
+.demo-btn {
+
+    height: 36px;
+
+    background: transparent;
+
+    border: 1px solid #644f1a;
+
+    color: var(--orange);
+
+    padding: 0 13px;
+
+    font-family: "Roboto Mono", monospace;
+
+    font-size: 13px;
+
+    cursor: pointer;
+
+}
+
+
+.demo-btn span {
+
+    display: inline-block;
+
+    width: 7px;
+
+    height: 7px;
+
+    background: var(--orange);
+
+    border-radius: 50%;
+
+    margin-right: 8px;
+
+}
+
+
+.refresh-btn {
+
+    border: none;
+
+    background: transparent;
+
+    color: #737983;
+
+    font-size: 28px;
+
+    cursor: pointer;
+
+}
+
+
+/* =========================================================
+   PAGE HEADING
+========================================================= */
+
+.page-heading {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: flex-end;
+
+    padding: 60px 55px 0;
+
+    margin-bottom: 38px;
+
+}
+
+
+.eyebrow {
+
+    color: #73809a;
+
+    font-family: "Roboto Mono", monospace;
+
+    letter-spacing: 2px;
+
+    font-size: 13px;
+
+    margin-bottom: 22px;
+
+}
+
+
+.page-heading h1 {
+
+    font-size: 48px;
+
+    line-height: 1;
+
+    font-weight: 600;
+
+    margin-bottom: 17px;
+
+}
+
+
+.page-heading p {
+
+    color: #73829a;
+
+    font-family: Arial, sans-serif;
+
+    font-size: 16px;
+
+}
+
+
+/* =========================================================
+   UPDATED
+========================================================= */
+
+.updated {
+
+    text-align: right;
+
+    margin-bottom: 4px;
+
+}
+
+
+.updated span {
+
+    display: block;
+
+    color: #64718a;
+
+    font-family: "Roboto Mono", monospace;
+
+    font-size: 12px;
+
+    margin-bottom: 8px;
+
+}
+
+
+.updated strong {
+
+    color: var(--cyan);
+
+    font-family: "Roboto Mono", monospace;
+
+    font-size: 12px;
+
+}
+
+
+/* =========================================================
+   FILTER PANEL
+========================================================= */
+
+.filter-panel {
+
+    margin: 0 55px 25px;
+
+    padding: 20px 22px;
+
+    background: #0e1014;
+
+    border: 1px solid var(--border);
+
+    display: flex;
+
+    align-items: flex-end;
+
+    gap: 18px;
+
+}
+
+
+.filter-title {
+
+    color: #73809a;
+
+    font-family: "Roboto Mono", monospace;
+
+    font-size: 12px;
+
+    letter-spacing: 2px;
+
+    min-width: 100px;
+
+    padding-bottom: 11px;
+
+}
+
+
+.filter-title i {
+
+    margin-right: 8px;
+
+}
+
+
+.filter-box {
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 7px;
+
+}
+
+
+.filter-box label,
+.search-box label {
+
+    color: #72809a;
+
+    font-family: "Roboto Mono", monospace;
+
+    font-size: 11px;
+
+}
+
+
+.filter-box select {
+
+    width: 190px;
+
+    height: 40px;
+
+    padding: 0 12px;
+
+    background: #181a1f;
+
+    border: 1px solid #30333a;
+
+    color: #f4f4f5;
+
+    font-family: Arial, sans-serif;
+
+    outline: none;
+
+}
+
+
+.filter-box select:focus {
+
+    border-color: var(--cyan);
+
+}
+
+
+/* =========================================================
+   SEARCH
+========================================================= */
+
+.search-box {
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 7px;
+
+    margin-left: auto;
+
+}
+
+
+.search-input {
+
+    width: 220px;
+
+    height: 40px;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 9px;
+
+    padding: 0 12px;
+
+    background: #181a1f;
+
+    border: 1px solid #30333a;
+
+}
+
+
+.search-input i {
+
+    color: #68758c;
+
+}
+
+
+.search-input input {
+
+    width: 100%;
+
+    background: transparent;
+
+    border: none;
+
+    outline: none;
+
+    color: white;
+
+    font-family: Arial, sans-serif;
+
+    font-size: 13px;
+
+}
+
+
+.search-input input::placeholder {
+
+    color: #68758c;
+
+}
+
+
+/* =========================================================
+   RESEARCH SIGNAL
+========================================================= */
+
+.research-signal {
+
+    min-height: 90px;
+
+    background: #0d1919;
+
+    border-left: 2px solid var(--cyan);
+
+    display: flex;
+
+    align-items: center;
+
+    padding: 20px 25px;
+
+    margin: 0 55px 27px;
+
+}
+
+
+.signal-icon {
+
+    color: var(--cyan);
+
+    font-size: 32px;
+
+    width: 42px;
+
+    margin-right: 25px;
+
+}
+
+
+.signal-title {
+
+    color: #73809a;
+
+    font-family: "Roboto Mono", monospace;
+
+    letter-spacing: 2px;
+
+    font-size: 13px;
+
+    margin-bottom: 10px;
+
+}
+
+
+.research-signal p {
+
+    color: #d5d9df;
+
+    font-family: Arial, sans-serif;
+
+    font-size: 14px;
+
+}
+
+
+/* =========================================================
+   CARDS
+========================================================= */
+
+.telemetry-card,
+.records-card {
+
+    background: var(--card);
+
+    border: 1px solid var(--border);
+
+    margin: 0 55px 30px;
+
+}
+
+
+/* =========================================================
+   CARD HEADER
+========================================================= */
+
+.card-header {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: flex-start;
+
+    padding: 28px 25px 0;
+
+}
+
+
+.card-label {
+
+    color: #73809a;
+
+    font-family: "Roboto Mono", monospace;
+
+    letter-spacing: 2px;
+
+    font-size: 12px;
+
+}
+
+
+.card-header h2 {
+
+    font-size: 26px;
+
+    font-weight: 600;
+
+    margin-top: 12px;
+
+}
+
+
+.record-count {
+
+    color: var(--cyan);
+
+    font-family: "Roboto Mono", monospace;
+
+    font-size: 11px;
+
+    padding-top: 4px;
+
+}
+
+
+.settings-icon {
+
+    color: #686d78;
+
+    font-size: 17px;
+
+}
+
+
+/* =========================================================
+   CHART
+========================================================= */
+
+.chart-container {
+
+    height: 390px;
+
+    padding: 20px 28px 25px;
+
+}
+
+
+.chart-container canvas {
+
+    width: 100% !important;
+
+    height: 100% !important;
+
+}
+
+
+/* =========================================================
+   TABLE
+========================================================= */
+
+.table-wrapper {
+
+    width: 100%;
+
+    overflow-x: auto;
+
+    margin-top: 25px;
+
+}
+
+
+table {
+
+    width: 100%;
+
+    border-collapse: collapse;
+
+    min-width: 900px;
+
+}
+
+
+thead {
+
+    background: #0d0f13;
+
+}
+
+
+th {
+
+    color: #68758c;
+
+    font-family: "Roboto Mono", monospace;
+
+    font-size: 11px;
+
+    letter-spacing: 1px;
+
+    font-weight: 400;
+
+    text-align: left;
+
+    padding: 15px 20px;
+
+    border-top: 1px solid #292c33;
+
+    border-bottom: 1px solid #292c33;
+
+}
+
+
+td {
+
+    padding: 16px 20px;
+
+    color: #cbd0d8;
+
+    font-family: Arial, sans-serif;
+
+    font-size: 13px;
+
+    border-bottom: 1px solid #24262c;
+
+}
+
+
+tbody tr {
+
+    transition: 0.15s ease;
+
+}
+
+
+tbody tr:hover {
+
+    background: #16181d;
+
+}
+
+
+td:first-child {
+
+    color: #8993a7;
+
+    font-family: "Roboto Mono", monospace;
+
+}
+
+
+.driver-cell {
+
+    color: white;
+
+    font-weight: 600;
+
+}
+
+
+.lap-time {
+
+    color: white;
+
+    font-family: "Roboto Mono", monospace;
+
+}
+
+
+.speed {
+
+    color: var(--cyan);
+
+    font-family: "Roboto Mono", monospace;
+
+}
+
+
+/* =========================================================
+   TYRE BADGES
+========================================================= */
+
+.tyre {
+
+    display: inline-block;
+
+    padding: 4px 9px;
+
+    font-family: "Roboto Mono", monospace;
+
+    font-size: 10px;
+
+    border: 1px solid;
+
+}
+
+
+.tyre.soft {
+
+    color: #ff4d4d;
+
+    border-color: #703333;
+
+}
+
+
+.tyre.medium {
+
+    color: #ffb400;
+
+    border-color: #705b20;
+
+}
+
+
+.tyre.hard {
+
+    color: #c5c8cd;
+
+    border-color: #555960;
+
+}
+
+
+/* =========================================================
+   RESPONSIVE
+========================================================= */
+
+@media (max-width: 1100px) {
+
+    .sidebar {
+
+        width: 230px;
+
+        min-width: 230px;
+
+    }
+
+    .main-content {
+
+        margin-left: 230px;
+
+        width: calc(100% - 230px);
+
+    }
+
+    .filter-panel {
+
+        flex-wrap: wrap;
+
+    }
+
+    .search-box {
+
+        margin-left: 0;
+
+    }
+
+    .filter-box select {
+
+        width: 170px;
+
+    }
+
+}
+
+
+@media (max-width: 800px) {
+
+    .sidebar {
+
+        position: relative;
+
+        width: 100%;
+
+        min-width: 100%;
+
+        min-height: auto;
+
+    }
+
+    .app {
+
+        flex-direction: column;
+
+    }
+
+    .main-content {
+
+        margin-left: 0;
+
+        width: 100%;
+
+    }
+
+    .side-nav {
+
+        display: grid;
+
+        grid-template-columns: 1fr 1fr;
+
+    }
+
+    .page-heading {
+
+        flex-direction: column;
+
+        align-items: flex-start;
+
+        gap: 25px;
+
+    }
+
+    .updated {
+
+        text-align: left;
+
+    }
+
+    .filter-panel {
+
+        margin-left: 30px;
+
+        margin-right: 30px;
+
+    }
+
+    .research-signal,
+    .telemetry-card,
+    .records-card {
+
+        margin-left: 30px;
+
+        margin-right: 30px;
+
+    }
+
+    .page-heading {
+
+        padding-left: 30px;
+
+        padding-right: 30px;
+
+    }
+
+    .topbar {
+
+        padding-left: 30px;
+
+        padding-right: 30px;
+
+    }
+
+}
+
+
+@media (max-width: 600px) {
+
+    .side-nav {
+
+        grid-template-columns: 1fr;
+
+    }
+
+    .filter-panel {
+
+        margin-left: 20px;
+
+        margin-right: 20px;
+
+        flex-direction: column;
+
+        align-items: stretch;
+
+    }
+
+    .filter-title {
+
+        padding-bottom: 0;
+
+    }
+
+    .filter-box select,
+    .search-input {
+
+        width: 100%;
+
+    }
+
+    .search-box {
+
+        width: 100%;
+
+    }
+
+    .research-signal,
+    .telemetry-card,
+    .records-card {
+
+        margin-left: 20px;
+
+        margin-right: 20px;
+
+    }
+
+    .page-heading {
+
+        padding-left: 20px;
+
+        padding-right: 20px;
+
+    }
+
+    .topbar {
+
+        padding: 0 20px;
+
+    }
+
+    .demo-btn {
+
+        display: none;
+
+    }
+
+    .page-heading h1 {
+
+        font-size: 40px;
+
+    }
+
+}

@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Driver Analysis</title>
+
+    <link rel="stylesheet" href="../CSS/driveranalysis.css">
+
+    <!-- Chart.js -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+
+<div class="overview-page">
+
+    <!-- ================= SIDEBAR ================= -->
+
+    <aside class="sidebar">
+
+        <div class="brand">
+
+            <div class="logo-box">F1</div>
+
+            <div class="brand-text">
+                <h2>APEX DATA</h2>
+                <p>Telemetry Lab</p>
+            </div>
+
+        </div>
+
+
+        <div class="workspace">
+
+            <div class="workspace-title">
+                <span>WORKSPACE</span>
+                
+            </div>
+
+
+            <nav class="side-nav">
+
+                <a href="../HTML/FRONTEND.HTML">
+                    <i class="fa-solid fa-house"></i>
+                    <span class="nav-number">00</span>
+                    Home
+                </a>
+
+                <a href="../HTML/overview.html">
+                    <i class="fa-solid fa-chart-column"></i>
+                    <span class="nav-number">01</span>
+                    Overview
+                </a>
+
+                <a href="../HTML/raceanalysis.html">
+                    <i class="fa-regular fa-flag"></i>
+                    <span class="nav-number">02</span>
+                    Race Analysis
+                </a>
+
+                <a href="../HTML/driveranalysis.html" class="active">
+                    <i class="fa-solid fa-car-side"></i>
+                    <span class="nav-number">03</span>
+                    Driver Analysis
+                </a>
+
+                <a href="../HTML/strategyanalysis.html">
+                    <i class="fa-solid fa-layer-group"></i>
+                    <span class="nav-number">04</span>
+                    Strategy Analysis
+                </a>
+
+                <a href="../HTML/telemetry.html">
+                    <i class="fa-solid fa-wave-square"></i>
+                    <span class="nav-number">05</span>
+                    Telemetry
+                </a>
+
+                <a href="../HTML/statistics.html">
+                    <i class="fa-solid fa-gauge-high"></i>
+                    <span class="nav-number">06</span>
+                    Statistics
+                </a>
+
+                
+
+            </nav>
+
+        </div>
+
+    </aside>
+
+
+    <!-- ================= MAIN ================= -->
+
+    <main class="main-content">
+
+
+        <!-- TOP BAR -->
+
+        <div class="top-bar">
+
+            <div class="breadcrumb">
+
+                <span>RESEARCH PROJECT</span>
+
+                <b>/</b>
+
+                <strong>Driver Analysis</strong>
+
+            </div>
+
+            
+
+        </div>
+
+
+        <!-- ================= HEADER ================= -->
+
+        <section class="driver-header">
+
+            <div class="header-left">
+
+                <div class="section-label">
+                    FORMULA 1 PERFORMANCE PRO
+                </div>
+
+                <h1>Driver Analysis</h1>
+
+                <p class="description">
+                    How do race strategies influence performance?
+                    Explore the answer through clearly marked sample data.
+                </p>
+
+            </div>
+
+
+            <div class="updated">
+
+                <p>LAST UPDATED</p>
+
+                <strong>JUST NOW</strong>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= DRIVER SELECTOR ================= -->
+
+        <section class="driver-selector">
+
+            <div class="selector-box">
+
+                <label>Driver</label>
+
+                <select id="driverSelect">
+
+                    <option value="rossi">A. Rossi</option>
+                    <option value="chen">L. Chen</option>
+                    <option value="silva">M. Silva</option>
+                    <option value="novak">E. Novak</option>
+                    <option value="williams">T. Williams</option>
+                    <option value="patel">N. Patel</option>
+                    <option value="laurent">J. Laurent</option>
+                    <option value="costa">R. Costa</option>
+                    <option value="ito">K. Ito</option>
+                    <option value="berg">S. Berg</option>
+                    <option value="okafor">D. Okafor</option>
+                    <option value="muller">P. Müller</option>
+                    <option value="singh">H. Singh</option>
+                    <option value="martin">G. Martin</option>
+                    <option value="kim">Y. Kim</option>
+                    <option value="carter">B. Carter</option>
+                    <option value="moretti">F. Moretti</option>
+                    <option value="inovak">I. Novak</option>
+                    <option value="csilva">C. Silva</option>
+
+                </select>
+
+            </div>
+
+
+            <div class="driver-info">
+                Driver profile · raw lap-level calculations
+            </div>
+
+        </section>
+
+
+        <!-- ================= DRIVER PROFILE ================= -->
+
+        <section class="driver-profile">
+
+            <div class="driver-number">
+                01
+            </div>
+
+
+            <div class="profile-info">
+
+                <div class="profile-label">
+                    DRIVER PROFILE
+                </div>
+
+                <h2 id="driverName">
+                    A. Rossi
+                </h2>
+
+                <p id="driverTeam">
+                    Scuderia Nord · Monaco Grand Prix
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= STAT CARDS ================= -->
+
+        <section class="driver-stats">
+
+            <div class="driver-stat-card">
+
+                <span>Start → finish</span>
+
+                <strong id="startFinish">
+                    1→1
+                </strong>
+
+            </div>
+
+
+            <div class="driver-stat-card">
+
+                <span>Position change</span>
+
+                <strong id="positionChange">
+                    0
+                </strong>
+
+            </div>
+
+
+            <div class="driver-stat-card">
+
+                <span>Points</span>
+
+                <strong id="points">
+                    23
+                </strong>
+
+            </div>
+
+
+            <div class="driver-stat-card">
+
+                <span>Pit stops</span>
+
+                <strong id="pitStops">
+                    9
+                </strong>
+
+            </div>
+
+
+            <div class="driver-stat-card">
+
+                <span>Fastest lap</span>
+
+                <strong id="fastestLap">
+                    74.402s
+                </strong>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= CHARTS ================= -->
+
+        <section class="driver-charts">
+
+
+            <!-- LAP TIME -->
+
+            <div class="driver-chart-card">
+
+                <div class="chart-heading">
+
+                    <div>
+
+                        <div class="chart-label">
+                            TELEMETRY / LAP TIME
+                        </div>
+
+                        <h2>
+                            Lap time trend
+                        </h2>
+
+                    </div>
+
+                    <i class="fa-solid fa-sliders"></i>
+
+                </div>
+
+                <div class="chart-container">
+
+                    <canvas id="lapTimeChart"></canvas>
+
+                </div>
+
+            </div>
+
+
+            <!-- TYRE PERFORMANCE -->
+
+            <div class="driver-chart-card">
+
+                <div class="chart-heading">
+
+                    <div>
+
+                        <div class="chart-label">
+                            COMPOUND / AVERAGE
+                        </div>
+
+                        <h2>
+                            Tyre performance
+                        </h2>
+
+                    </div>
+
+                    <i class="fa-solid fa-sliders"></i>
+
+                </div>
+
+                <div class="chart-container">
+
+                    <canvas id="tyreChart"></canvas>
+
+                </div>
+
+            </div>
+
+
+        </section>
+
+    </main>
+
+</div>
+
+
+<script src="../../BACKEND/JAVASCRIPT/driveranalysis.js"></script>
+
+</body>
+</html>
